@@ -1,0 +1,6 @@
+{
+  "name": "Jayashwin Dal Portfolio",
+  "description": "A modern responsive portfolio and professional credentials dashboard for Jayashwin Avinash Dal, featuring skills, experience, projects, and custom Firebase authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
